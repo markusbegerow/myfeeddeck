@@ -73,6 +73,17 @@ Webhooks are triggered by clicking the 🔁 button on each article.
 - 🔐 Optional login functionality
 - 📲 Mobile responsive view
 
+## License
+
+This project is licensed under the MIT License.
+
+Copyright © 2025-2026 Markus Begerow.
+
+See the [LICENSE](LICENSE) file for details.
+
+Third-party dependencies remain subject to their
+respective licenses.
+
 ## 🙋‍♂️ Get Involved
 
 Pull requests and feature ideas are welcome! You can:
